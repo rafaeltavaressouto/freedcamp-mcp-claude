@@ -1,0 +1,14 @@
+name = "freedcamp-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+
+# Os segredos NÃO ficam aqui. Cadastre com:
+#   npx wrangler secret put FREEDCAMP_API_KEY
+#   npx wrangler secret put FREEDCAMP_API_SECRET
+#   npx wrangler secret put MCP_TOKEN
+
+[vars]
+# Fuso usado para saber se uma tarefa está atrasada (lista IANA, ex.: America/Manaus)
+TIMEZONE = "America/Sao_Paulo"
